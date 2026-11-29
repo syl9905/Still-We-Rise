@@ -325,6 +325,7 @@ summary:focus-visible {
    LIENS ET TEXTE
    ============================================================ */
 a {
+  text-decoration: none !important;
   color: var(--accentClr);
   font-weight: 600;
   transition: color .15s;
