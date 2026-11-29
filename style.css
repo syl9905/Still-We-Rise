@@ -325,13 +325,14 @@ summary:focus-visible {
    LIENS ET TEXTE
    ============================================================ */
 a {
-  font-weight: 600;
-  text-decoration: none;
-  color: var(--textColorAccent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  text-decoration-color: var(--accentClr);
   transition: color .15s;
 }
 
-a:hover { color: var(--accentClr); }
+a:hover { color: var(--textColorAccent); }
 
 .emojione { width: 19px !important; }
 
