@@ -1373,6 +1373,7 @@ a.forumtitle:hover {
   font-style: italic;
   font-weight: 400;
   color: var(--accentClr);
+  text-transform: lowercase;
 }
 
 .forum_lastpost a:hover { color: var(--textColorAccent); }
@@ -1490,7 +1491,7 @@ a.big:last-child, a.glue:last-child, a.grace:last-child {
   color: var(--contrastLighter);
 }
 
-.qeel-right { text-align: left; }
+.qeel-right { text-align: left;     text-transform: lowercase;}
 
 /* Labels QEEL */
 .qeel > div > .h3,
