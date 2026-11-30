@@ -1332,12 +1332,12 @@ a.forumtitle:hover {
 
 .forum_avatar img {
   display: block;
-  width: 70px;
-  height: 130px;
+  width: 60px;
+  height: 60px;
   object-fit: cover;
   object-position: center top;
   border: var(--borderMid);
-  border-radius: 1px;
+  border-radius: 50%;
   filter: grayscale(0) contrast(1.08) brightness(0.95);
 }
 
