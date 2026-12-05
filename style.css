@@ -1400,7 +1400,7 @@ a.forumtitle:hover {
 
 .qeel-left { border-radius: 0; }
 
-#last_user { display: flex; align-items: center; }
+#last_user { display: flex; align-items: center; text-transform: lowercase; }
 
 #lastuser_avatar {
   position: relative;
@@ -1477,6 +1477,7 @@ a.big:last-child, a.glue:last-child, a.grace:last-child {
   overflow: auto;
   font-family: var(--font);
   font-size: var(--little-size);
+  text-transform: lowercase;
 }
 
 #online_users br { display: none; }
@@ -1659,6 +1660,7 @@ a.big:last-child, a.glue:last-child, a.grace:last-child {
 .topic-author {     
    font-family: var(--fontMono);
    font-size: var(--little-size);
+   text-transform: lowercase;
 }
 
 .topic_msgicon { margin-right: 4px; }
@@ -1698,6 +1700,7 @@ a.big:last-child, a.glue:last-child, a.grace:last-child {
   font-size: var(--little-size);
   color: var(--contrastLighter);
   flex-shrink: 0;
+  text-transform: lowercase;
 }
 
 .topicslist-lastpost {
@@ -1729,6 +1732,7 @@ a.big:last-child, a.glue:last-child, a.grace:last-child {
   font-style: italic;
   font-size: var(--little-size);
   color: var(--contrastLighter);
+  text-transform: lowercase;
 }
 
 .topic-type {
@@ -2252,7 +2256,7 @@ blockquote cite a { text-decoration: none !important; color: var(--accentClr); }
   text-transform: uppercase;
   letter-spacing: 0.08em;
   font-size: var(--little-size);
-  color: var(--contrastLighter);
+  color: var(--contrastLighter) !important;
 }
 
 .profile_admin { text-align: center; margin: 10px 0 0; }
