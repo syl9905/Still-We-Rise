@@ -326,12 +326,12 @@ summary:focus-visible {
    ============================================================ */
 a {
   text-decoration: none !important;
-  color: var(--accentClr);
+  color: var(--textColorAccent);
   font-weight: 600;
   transition: color .15s;
 }
 
-a:hover { color: var(--textColorAccent); }
+a:hover { color: var(--accentClr); }
 
 .emojione { width: 19px !important; }
 
