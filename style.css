@@ -490,7 +490,7 @@ a.sceditor-button { height: 26px !important; width: 26px !important; }
 .sceditor-container textarea:focus { outline: none; }
 
 html#sceditor_smilies,
-body#sce_smilies_body { background: transparent !important; }
+body#sce_smilies_body { background: var(--bg) !important; }
 
 /* ============================================================
    PAGINATION
@@ -3170,3 +3170,7 @@ t-rule {
   .fiche-sleeve::before,
   .fiche-mood img { transition: none; }
 }
+
+.fiche blockquote br,
+.sm-card blockquote br,
+.home blockquote br { display: inline; }
